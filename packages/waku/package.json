@@ -1,6 +1,6 @@
 {
   "name": "waku",
-  "description": "⛩️ The minimal React framework",
+  "description": "\u26e9\ufe0f The minimal React framework",
   "version": "0.26.1",
   "type": "module",
   "author": "Daishi Kato",
@@ -62,7 +62,7 @@
     "dist"
   ],
   "scripts": {
-    "dev": "swc src -d dist -w --strip-leading-paths",
+    "dev": "node init && swc src -d dist -w --strip-leading-paths",
     "test": "vitest run",
     "test:watch": "vitest",
     "compile": "rm -rf dist *.tsbuildinfo && pnpm run compile:code && pnpm run compile:types && cp ../../README.md .",

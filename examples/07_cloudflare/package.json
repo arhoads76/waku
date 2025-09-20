@@ -5,9 +5,9 @@
   "private": true,
   "scripts": {
     "cf-typegen": "wrangler types",
-    "dev": "waku dev",
-    "build": "waku build --with-cloudflare",
-    "start": "wrangler dev"
+    "dev": "node init && waku dev",
+    "build": "node init && waku build --with-cloudflare",
+    "start": "node init && wrangler dev"
   },
   "dependencies": {
     "hono": "4.9.6",

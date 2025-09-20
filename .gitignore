@@ -4,12 +4,14 @@ node_modules
 dist
 /packages/waku/README.md
 /packages/create-waku/template
-.env.local
 .devcontainer
-.vscode
 *.tsbuildinfo
 .cache
 .nvmrc
 .node-version
 pages.gen.ts
 test-results
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
