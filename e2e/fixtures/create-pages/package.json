@@ -4,10 +4,10 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "dev": "waku dev",
-    "build": "waku build",
-    "start": "waku start",
-    "start:static": "serve dist/public -p 8080"
+    "dev": "node init && waku dev",
+    "build": "node init && waku build",
+    "start": "node init && waku start",
+    "start:static": "node init && serve dist/public -p 8080"
   },
   "dependencies": {
     "react": "19.1.1",
